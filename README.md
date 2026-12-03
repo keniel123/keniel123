@@ -1,9 +1,12 @@
 ### Hi, I'm Keniel 👋
 
-PhD researcher in AI at the **University of Southampton** (UKRI MINDS CDT). I build machine learning that reads signals:
-whole-body **3D human motion from video**, **radar and WiFi sensing** that works where cameras can't, and
-**explainable models of gene expression**. I'm also a research assistant on the EPSRC-funded
-**RADAR-SIGN-BRIDGE** project, working on camera-free British Sign Language recognition with radar.
+**From signals to understanding.** Machine learning across vision, physical sensing and biological systems.
+
+I'm a machine learning researcher at the **University of Southampton** (UKRI MINDS CDT), interested in how machines
+perceive, represent and understand the world. My work spans **human motion reconstruction**, **radar and wireless sensing**,
+**sign language understanding** and **computational biology**. I combine machine learning with physical modelling and
+domain knowledge to build systems that generalise beyond the conditions they were trained in. I'm also a research
+assistant on the EPSRC-funded **RADAR-SIGN-BRIDGE** project, working on camera-free British Sign Language recognition with radar.
 
 [Website](https://keniel123.github.io) · [Google Scholar](https://scholar.google.com/citations?user=K0khVagAAAAJ) · [Hugging Face](https://huggingface.co/keniel123) · [LinkedIn](https://www.linkedin.com/in/keniel-peart) · [ORCID](https://orcid.org/0009-0004-2652-3878)
 
